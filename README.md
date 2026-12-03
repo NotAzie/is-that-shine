@@ -1,6 +1,6 @@
 # echo.us — prism mode
 
-A live WebGL art piece by **NotAzie**.
+A live WebGL art piece by **NotAzie** · **[Live Demo](https://notazie.github.io/is-that-shine/)**
 
 Open the site, allow camera access, and step into a prism / fracture / void scene that is lit by your own reflection. The webcam feed drives the brightness, the ghost trails, and the chrome `echo.us` wordmark floating in the centre.
 
