@@ -13,9 +13,6 @@ Thumbs.db
 .idea/*
 *.sublime-*
 
-# generated deploy artifact placeholder
-public/icons/icon-192.png
-
 # release-audit scaffolding (not shipped)
 RELEASE_REPORT.md
 AUDIT_DECISION.md
